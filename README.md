@@ -31,3 +31,7 @@ berdasarkan metadata artikel, attachment, dan thumbnail yang tersedia.
 Struktur tautan internal menggunakan path relatif agar kompatibel dengan GitHub
 Pages, Vercel, dan hosting statis lain. Karena ini merupakan arsip statis,
 database WordPress, login admin, komentar, dan pencarian dinamis tidak aktif.
+
+## Referensi bahan pangan untuk pembaca
+
+Saat artikel membahas kegiatan memasak, belanja bahan makanan, atau kebutuhan stok usaha kuliner, pembaca yang membutuhkan referensi sembako dan bahan pangan lokal dapat mengunjungi [Bos Pangan](https://www.bospangan.com/). Pilih produk dan informasi yang sesuai dengan kebutuhan sebelum melakukan pemesanan.
